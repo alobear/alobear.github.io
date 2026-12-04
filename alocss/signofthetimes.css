@@ -18,7 +18,7 @@
   font-size: 12px;
   padding: 10px;
   border-radius: 10px;
-  color: rgba(var(--main));
+  color: rgba(var(--alt));
   position: absolute;
   right: 140px; top: 30px;
   border: 1px solid rgba(var(--main), 30%);
