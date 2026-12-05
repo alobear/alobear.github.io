@@ -9,6 +9,7 @@
  padding: 30px 30px 60px 30px;
   margin-top: 40px; margin-left: 70px; margin-right: 10px; margin-bottom: 70px;
   line-height: 18px;
+  text-align: justify;
   font-family: courier, 'monospace';
   border-radius: 10px;
   border: 1px solid rgba(var(--alt), 30%);
