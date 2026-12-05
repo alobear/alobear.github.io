@@ -71,9 +71,9 @@ margin-right: 20px;
   
 .sott-tag a { text-transform: lowercase;
   font-family: courier, 'monospace';
-   color: rgba(var(--main));
+   color: rgba(var(--alt));
    font-size: 14px;
    font-weight: 800px;
    text-decoration: underline;
-   text-decoration-color:rgba(var(--alt));
+   text-decoration-color:rgba(var(--main));
    text-decoration-thickness: 2px; }
