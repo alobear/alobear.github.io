@@ -38,10 +38,7 @@
   top: 130px; left: 35px;
   font-family: 'harc';
   font-size: 50px;
-           height: 50px; width: 50px;
-  background: linear-gradient(to bottom right, rgba(var(--main)), rgba(var(--alt)));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+color: rgba(var(--alt));
   z-index: 2;}
 
 .sott-ico:before { content: var(--unicode);}
