@@ -12,7 +12,7 @@
   text-align: justify;
   font-family: courier, 'monospace';
   border-radius: 10px;
-  border: 1px solid rgba(var(--alt), 30%);
+  border: 2px solid rgba(var(--alt), 30%);
   z-index: 1; }
   
   .sott-date { background: #fff;
