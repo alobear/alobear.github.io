@@ -41,7 +41,10 @@
 color: rgba(var(--alt));
   z-index: 2;}
 
-.sott-ico:before { content: var(--unicode);}
+.sott-ico:before { content: var(--unicode);
+    background: radial-gradient(circle, rgba(var(--alt)), rgba(var(--main)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;}
 
 .sott-pst u { color: rgba(var(--main));
   text-decoration: underline 2px;
