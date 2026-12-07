@@ -35,9 +35,9 @@
   border: 1px solid rgba(var(--main), 30%);}
 
 .sott-ico { position: absolute;
-  top: 132px; left: 32px;
+  top: 135px; left: 35px;
   font-family: 'harc';
-  font-size: 50px;
+  font-size: 45px;
 color: rgba(var(--alt));
   z-index: 2;}
 
@@ -45,7 +45,7 @@ color: rgba(var(--alt));
     background: radial-gradient(circle, rgba(var(--alt)), rgba(var(--main)));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-                 font-size: 50px;}
+                 font-size: 45px;}
 
 .sott-pst u { color: rgba(var(--main));
   text-decoration: underline 2px;
