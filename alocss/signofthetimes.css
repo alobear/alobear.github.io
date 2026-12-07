@@ -55,6 +55,7 @@ color: rgba(var(--alt));
   font-weight: 700px;}
   
 .sott-pst b { color: rgba(var(--main));
+             font-size: 14px;
   font-weight: 900;}
 
 .sott-pst hr { width: 50px;
