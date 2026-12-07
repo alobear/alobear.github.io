@@ -35,7 +35,7 @@
   border: 1px solid rgba(var(--main), 30%);}
 
 .sott-ico { position: absolute;
-  top: 135px; left: 35px;
+  top: 130px; left: 40px;
   font-family: 'harc';
   font-size: 45px;
 color: rgba(var(--alt));
