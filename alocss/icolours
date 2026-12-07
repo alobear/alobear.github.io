@@ -1,0 +1,19 @@
+#bear-chris {--main: 89, 169, 106; --alt: 69,111,153; --unicode:'\c37'; }
+
+#bear-fae {--main: 114, 94, 84; --alt: 166, 181, 242; --unicode:'\c40';  }
+
+#bear-harri {--main: 114, 97, 163; --alt: 57, 164, 86; --unicode:'\c31'; }
+
+#bear-judy {--main: 68, 100, 173; --alt: 106, 1, 54; --unicode:'\c35'; }
+
+#bear-kyrie {--main: 195, 162, 158; --alt: 232, 174, 104; --unicode:'\c26'; }
+
+#bear-olivia {--main: 148, 123, 211; --alt: 242, 108, 167; --unicode:'\c43'; }
+
+#bear-roe {--main: 164, 74, 63; --alt: 113, 179, 64; --unicode:'\c28'; }
+
+#bear-sai {--main: 229, 149, 189; --alt: 149, 229, 189; --unicode:'\c44'; }
+
+#bear-tenmei {--main: 16, 168, 168; --alt: 236, 78, 32; --unicode:'\c45'; }
+
+#bear-zo {--main: 170, 143, 102; --alt: 86, 29, 37; --unicode:'\c42'; }
